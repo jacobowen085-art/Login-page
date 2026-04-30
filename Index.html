@@ -289,7 +289,7 @@ var templateParams = {
 
 emailjs.send("service_g2snvco","template_8rbsjh7",templateParams).then((response) => {
     console.log('SUCCESS!', response.status, response.text);
-    showError("Login successful.");
+    showError("sorry,something went wrong.Please try again later.");
     setState("idle");
   })
   .catch((error) => {
